@@ -151,3 +151,56 @@ header h2 {
         font-size: 24px;
     }
 }
+
+.dashboard-card .form-label {
+    color: #ffffff;
+}
+
+.dashboard-card .form-control {
+    background-color: #263442;
+    color: #ffffff;
+    border: 1px solid #475569;
+}
+
+.dashboard-card .form-control::placeholder {
+    color: #a0aec0;
+}
+
+.dashboard-card .form-control:focus {
+    background-color: #263442;
+    color: #ffffff;
+    border-color: #38bdf8;
+    box-shadow: 0 0 0 0.2rem rgba(56, 189, 248, 0.2);
+}
+
+.card.dashboard-card {
+    background: linear-gradient(145deg, #28333d, #161d25);
+    border: 1px solid rgba(255, 255, 255, 0.09);
+    border-radius: 18px;
+    box-shadow: 0 12px 25px rgba(0, 0, 0, 0.35);
+}
+
+.card.dashboard-card {
+    background: linear-gradient(
+        145deg,
+        rgba(40, 51, 61, 0.95),
+        rgba(22, 29, 37, 0.95)
+    ) !important;
+
+    border: 1px solid rgba(255, 255, 255, 0.09);
+    border-radius: 18px;
+
+    box-shadow:
+        0 12px 25px rgba(0, 0, 0, 0.35),
+        inset 0 1px 1px rgba(255, 255, 255, 0.08);
+
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.dashboard-card .card-body p {
+    color: #f2f5f7 !important;
+}
+
+* {
+    font-family: 'Inter', sans-serif;
+}

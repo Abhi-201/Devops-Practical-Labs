@@ -1,0 +1,28 @@
+services:
+  web:
+    build: .
+    container_name: dailyspend-app
+    ports:
+      - "5000:5000"
+    environment:
+      DB_HOST: db
+      DB_NAME: dailyspend
+      DB_USER: dailyspend
+      DB_PASSWORD: spend123
+      DB_PORT: 5432
+    depends_on:
+      - db
+  db:
+    image: postgres:16
+    environment:
+      POSTGRES_DB: dailyspend
+      POSTGRES_USER: dailyspend
+      POSTGRES_PASSWORD: spend123
+
+    volumes:
+      - postgres_data:/var/lib/postgresql/data
+
+volumes:
+  postgres_data:
+    external: true
+    name: 3df9d6772b8de5096e6c51e27122d058dab28b251f9221a35f31260689e88bc0
